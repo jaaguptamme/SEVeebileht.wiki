@@ -6,4 +6,4 @@ Lehe loojad on **[Marilin Ahvenainen](https://github.com/MarilinAhvenainen)**, *
 **Tiimisisene tööjaotus:**
 * Marilin hankis andmed asutuste kohta ja tegeleb avalehe loomisega. 
 * Aleksandra tegeleb huvitavamaid kohti tutvustava vahelehe loomisega.
-* Jaagup 
+* Jaagup loob otsingumootori ja "Kontakteeru meiega" vahelehte.
