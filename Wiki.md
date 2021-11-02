@@ -6,4 +6,4 @@ Lehe loojad on **[Marilin Ahvenainen](https://github.com/MarilinAhvenainen)**, *
 **Tiimisisene tööjaotus:**
 * Marilin hankis andmed asutuste kohta ja tegeleb avalehe loomisega. Ta vastutab rühmasiseste koosolekute eest ja tema kodu.ut.ee lehele läheb valmis veebileht üles.
 * Aleksandra tegeleb huvitavamaid kohti tutvustava vahelehe loomisega. Samuti vastutab ta tähtaegadest kinnipidamise üle.
-* Jaagup loob otsingumootori ja "Kontakteeru meiega" vahelehte. Tema vastutusalas on rühmasisene infovahetus ja esitluse kuupäeva valimine.
+* Jaagup loob otsingumootori ja "Kontakteeru meiega" vahelehti. Tema vastutusalas on rühmasisene infovahetus ja esitluse kuupäeva valimine.
